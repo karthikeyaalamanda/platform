@@ -1,0 +1,6 @@
+{
+  "name": "Blogging Platform",
+  "description": "A modern, responsive blogging platform with user registration, authentication, blog post creation, editing, and deletion, and a dynamic comments section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
